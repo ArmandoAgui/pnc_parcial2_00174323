@@ -1,0 +1,361 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Parcial2PNC
+meta:
+  id: wrk_74d0d18add334305be284839206fa3ba
+  created: 1779758070358
+  modified: 1779758070358
+  description: ""
+collection:
+  - name: Article
+    meta:
+      id: fld_743d8b184ad442d491f7f981e29d1ff5
+      created: 1779758147839
+      modified: 1779760140352
+      sortKey: -1779758147839
+      description: ""
+    children:
+      - url: http://localhost:8080/artefacts
+        name: New Request
+        meta:
+          id: req_c2accb2c3ee04d4dada8b503edbeff56
+          created: 1779759353300
+          modified: 1779759382372
+          isPrivate: false
+          description: ""
+          sortKey: -1779759353300
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Pocion de Vida",
+               "type": "POCION",
+               "price": 25.50,
+               "providerId": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/artefacts?category=POCION
+        name: New Request
+        meta:
+          id: req_5c5335fd496b4332b17fb7e36c4416ab
+          created: 1779759456616
+          modified: 1779759946944
+          isPrivate: false
+          description: ""
+          sortKey: -1779759456616
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/artefacts/1
+        name: New Request
+        meta:
+          id: req_5db3694183d54a70807bf51fc4aa2fec
+          created: 1779759483377
+          modified: 1779759628589
+          isPrivate: false
+          description: ""
+          sortKey: -1779759483377
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/artefacts/1
+        name: New Request
+        meta:
+          id: req_2a3c79fe2cfe46f08f54d69cfc5b271b
+          created: 1779759564989
+          modified: 1779759689977
+          isPrivate: false
+          description: ""
+          sortKey: -1779759564989
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Pocion de curacion",
+            	"active": "false"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/artefacts/1
+        name: PrecioInvalido
+        meta:
+          id: req_a98b1d1860b2488486480660aee5cc30
+          created: 1779759728046
+          modified: 1779760120209
+          isPrivate: false
+          description: ""
+          sortKey: -1779759524183
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"price": 0
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/artefacts
+        name: NombreDuplicado
+        meta:
+          id: req_ee43dc775df441ccbb394db4dfef7992
+          created: 1779760152742
+          modified: 1779760179312
+          isPrivate: false
+          description: ""
+          sortKey: -1779758941361
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Pocion de curacion",
+               "type": "POCION",
+               "price": 25.50,
+               "providerId": 1
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/artefacts
+        name: ProveedorInexistente
+        meta:
+          id: req_15be03be14554590a8acca7af241f697
+          created: 1779760215573
+          modified: 1779760243345
+          isPrivate: false
+          description: ""
+          sortKey: -1779758735391.5
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Pocion de veneno",
+               "type": "POCION",
+               "price": 25.50,
+               "providerId": 5
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Provider
+    meta:
+      id: fld_dda73d5ef7ef4c33b9b084a5170b9a1a
+      created: 1779758155697
+      modified: 1779758179426
+      sortKey: -1779758155697
+      description: ""
+    children:
+      - url: http://localhost:8080/providers
+        name: New Request
+        meta:
+          id: req_b5d836419a5146e3ac059b0905b4ad0a
+          created: 1779758167026
+          modified: 1779759213837
+          isPrivate: false
+          description: ""
+          sortKey: -1779758167026
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "http://localhost:8080/providers "
+        name: New Request
+        meta:
+          id: req_63a1db0ab19d4212b9a5e151263556c3
+          created: 1779758182652
+          modified: 1779759176153
+          isPrivate: false
+          description: ""
+          sortKey: -1779758182652
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Gremio de Alquimistas",
+                "type": "POCION",
+                "active": true	
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:8080/providers/1
+        name: New Request
+        meta:
+          id: req_76623e26df0642b8bb35d826e8003b36
+          created: 1779758529422
+          modified: 1779759284073
+          isPrivate: false
+          description: ""
+          sortKey: -1779758529422
+        method: PUT
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Gremio Supremo de Alquimistas",
+               "type": "POCION",
+               "active": true
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: " http://localhost:8080/providers/1"
+        name: New Request
+        meta:
+          id: req_de8748c500a34b3fa62d2b3092e42097
+          created: 1779759235431
+          modified: 1779759242089
+          isPrivate: false
+          description: ""
+          sortKey: -1779580272492.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.6.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_f72e76ddc1550fa9350ebe6631ab8150020fbda0
+    created: 1779758070368
+    modified: 1779758070368
+environments:
+  name: Base Environment
+  meta:
+    id: env_f72e76ddc1550fa9350ebe6631ab8150020fbda0
+    created: 1779758070363
+    modified: 1779758070363
+    isPrivate: false
